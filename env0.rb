@@ -5,20 +5,20 @@
 class Env0 < Formula
   desc "The env0 CLI"
   homepage "https://www.env0.com"
-  version "2.7.2"
+  version "2.8.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/env0/homebrew-tap/releases/download/cli-v2.7.2/env0_2.7.2_darwin_amd64.tar.gz"
-      sha256 "888d58eb1af2ba95c7cba023057ee637eced418fe8a10fad81c1acf1b0f8e1cf"
+      url "https://github.com/env0/homebrew-tap/releases/download/cli-v2.8.0/env0_2.8.0_darwin_amd64.tar.gz"
+      sha256 "2928b13b32e676329b138a2a01055462c7caf3c61df6752cf63ec28e13d6f85e"
 
       define_method(:install) do
         bin.install "env0"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/env0/homebrew-tap/releases/download/cli-v2.7.2/env0_2.7.2_darwin_arm64.tar.gz"
-      sha256 "03bc1bf42dc6cb134adcbb992fec0c8f67bfa01e7b69cd25772382716d423b9f"
+      url "https://github.com/env0/homebrew-tap/releases/download/cli-v2.8.0/env0_2.8.0_darwin_arm64.tar.gz"
+      sha256 "0dec524ec37e8219d0e128eeaa1f520f30dc1320d9aded4312784c710d73ca58"
 
       define_method(:install) do
         bin.install "env0"
@@ -28,15 +28,15 @@ class Env0 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/env0/homebrew-tap/releases/download/cli-v2.7.2/env0_2.7.2_linux_amd64.tar.gz"
-      sha256 "9286162d424204a5bcc90b6dd83d69f3c2ea32e8b532271d040d88b505e16e08"
+      url "https://github.com/env0/homebrew-tap/releases/download/cli-v2.8.0/env0_2.8.0_linux_amd64.tar.gz"
+      sha256 "61d78ec9f53bede1903f7a578cb5fc2a2a63dfd27b3fb2747ed7188574ff6976"
       define_method(:install) do
         bin.install "env0"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/env0/homebrew-tap/releases/download/cli-v2.7.2/env0_2.7.2_linux_arm64.tar.gz"
-      sha256 "8395d7155100954eca14321984f096e8040ea35f388769d812d06c82bf8238ce"
+      url "https://github.com/env0/homebrew-tap/releases/download/cli-v2.8.0/env0_2.8.0_linux_arm64.tar.gz"
+      sha256 "eac4f4391b6f7722187315e847188fbf5dc263e6d666a29ec8c10143924882d9"
       define_method(:install) do
         bin.install "env0"
       end
